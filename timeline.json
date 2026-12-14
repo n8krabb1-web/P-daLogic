@@ -1,0 +1,28 @@
+{
+  "stories": [
+    {
+      "id": "locke-1693",
+      "title": "John Locke – Erziehung und Erfahrung",
+      "startDate": "1693-01-01 00:00:00",
+      "endDate": "1693-01-01 00:00:00",
+      "text": "Some Thoughts Concerning Education. Erfahrung, Erziehung und Menschenbild – Erfaring, opdragelse og menneskesyn.",
+      "media": []
+    },
+    {
+      "id": "steiner-1919",
+      "title": "Gründung der ersten Waldorfschule",
+      "startDate": "1919-09-07 00:00:00",
+      "endDate": "1919-09-07 00:00:00",
+      "text": "Rudolf Steiner und die Waldorfpädagogik im historischen Kontext der Reformpädagogik.",
+      "media": []
+    },
+    {
+      "id": "bowlby-1969",
+      "title": "John Bowlby – Bindungstheorie",
+      "startDate": "1969-01-01 00:00:00",
+      "endDate": "1969-01-01 00:00:00",
+      "text": "Veröffentlichung von Attachment and Loss, Band 1. Bindung und emotionale Sicherheit – Tilknytning og tryghed.",
+      "media": []
+    }
+  ]
+}
